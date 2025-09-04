@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: solana-bot
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python dex_bot.py"
